@@ -1,46 +1,46 @@
 window.icebergDataCallback({
-  "last_updated": "12/04/26",
-  "total_icebergs": 38,
+  "last_updated": "12/18/26",
+  "total_icebergs": 37,
   "icebergs": [
     {
       "iceberg": "a76c",
-      "dms_longitude": "23 19'W",
-      "dms_lattitude": "57 16'S",
-      "longitude": -2319.0,
-      "lattitude": -5716.0,
-      "recent_observation": "11/19/26"
+      "dms_longitude": "22 18'W",
+      "dms_lattitude": "58 31'S",
+      "longitude": -2218.0,
+      "lattitude": -5831.0,
+      "recent_observation": "12/01/26"
     },
     {
       "iceberg": "a81",
-      "dms_longitude": "35 21'W",
-      "dms_lattitude": "53 55'S",
-      "longitude": -3521.0,
-      "lattitude": -5355.0,
-      "recent_observation": "11/24/26"
+      "dms_longitude": "37 10'W",
+      "dms_lattitude": "52 27'S",
+      "longitude": -3710.0,
+      "lattitude": -5227.0,
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "a83",
-      "dms_longitude": "48 19'W",
-      "dms_lattitude": "59 20'S",
-      "longitude": -4819.0,
-      "lattitude": -5920.0,
-      "recent_observation": "11/16/26"
+      "dms_longitude": "48 22'W",
+      "dms_lattitude": "59 35'S",
+      "longitude": -4822.0,
+      "lattitude": -5935.0,
+      "recent_observation": "12/13/26"
     },
     {
       "iceberg": "a84",
-      "dms_longitude": "86 59'W",
-      "dms_lattitude": "68 31'S",
-      "longitude": -8659.0,
-      "lattitude": -6831.0,
-      "recent_observation": "11/29/26"
+      "dms_longitude": "85 48'W",
+      "dms_lattitude": "68 9'S",
+      "longitude": -8548.0,
+      "lattitude": -689.0,
+      "recent_observation": "12/12/26"
     },
     {
       "iceberg": "a85",
-      "dms_longitude": "45 31'W",
-      "dms_lattitude": "59 26'S",
-      "longitude": -4531.0,
-      "lattitude": -5926.0,
-      "recent_observation": "10/18/26"
+      "dms_longitude": "43 34'W",
+      "dms_lattitude": "54 53'S",
+      "longitude": -4334.0,
+      "lattitude": -5453.0,
+      "recent_observation": "12/02/26"
     },
     {
       "iceberg": "b09b",
@@ -48,7 +48,7 @@ window.icebergDataCallback({
       "dms_lattitude": "66 4'S",
       "longitude": 14312.0,
       "lattitude": -664.0,
-      "recent_observation": "11/29/26"
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "b09g",
@@ -56,31 +56,31 @@ window.icebergDataCallback({
       "dms_lattitude": "68 12'S",
       "longitude": 4131.0,
       "lattitude": -6812.0,
-      "recent_observation": "11/29/26"
+      "recent_observation": "12/14/26"
     },
     {
       "iceberg": "b22a",
-      "dms_longitude": "162 36'E",
-      "dms_lattitude": "69 26'S",
-      "longitude": 16236.0,
-      "lattitude": -6926.0,
-      "recent_observation": "11/29/26"
+      "dms_longitude": "162 3'E",
+      "dms_lattitude": "69 21'S",
+      "longitude": 1623.0,
+      "lattitude": -6921.0,
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "b22f",
-      "dms_longitude": "174 49'W",
-      "dms_lattitude": "67 9'S",
-      "longitude": -17449.0,
-      "lattitude": -679.0,
-      "recent_observation": "11/29/26"
+      "dms_longitude": "175 31'W",
+      "dms_lattitude": "67 25'S",
+      "longitude": -17531.0,
+      "lattitude": -6725.0,
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "b22h",
-      "dms_longitude": "163 44'E",
+      "dms_longitude": "163 45'E",
       "dms_lattitude": "70 8'S",
-      "longitude": 16344.0,
+      "longitude": 16345.0,
       "lattitude": -708.0,
-      "recent_observation": "11/29/26"
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "b29",
@@ -88,39 +88,39 @@ window.icebergDataCallback({
       "dms_lattitude": "73 45'S",
       "longitude": -11042.0,
       "lattitude": -7345.0,
-      "recent_observation": "11/29/26"
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "b51",
-      "dms_longitude": "131 34'W",
-      "dms_lattitude": "74 13'S",
-      "longitude": -13134.0,
-      "lattitude": -7413.0,
-      "recent_observation": "11/29/26"
+      "dms_longitude": "131 42'W",
+      "dms_lattitude": "74 11'S",
+      "longitude": -13142.0,
+      "lattitude": -7411.0,
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "c15",
-      "dms_longitude": "143 1'E",
-      "dms_lattitude": "65 49'S",
-      "longitude": 1431.0,
-      "lattitude": -6549.0,
-      "recent_observation": "11/29/26"
+      "dms_longitude": "143 4'E",
+      "dms_lattitude": "65 50'S",
+      "longitude": 1434.0,
+      "lattitude": -6550.0,
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "c18b",
-      "dms_longitude": "47 27'E",
-      "dms_lattitude": "66 53'S",
-      "longitude": 4727.0,
-      "lattitude": -6653.0,
-      "recent_observation": "11/29/26"
+      "dms_longitude": "47 37'E",
+      "dms_lattitude": "66 43'S",
+      "longitude": 4737.0,
+      "lattitude": -6643.0,
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "c18c",
-      "dms_longitude": "39 5'E",
-      "dms_lattitude": "68 29'S",
-      "longitude": 395.0,
-      "lattitude": -6829.0,
-      "recent_observation": "11/29/26"
+      "dms_longitude": "39 1'E",
+      "dms_lattitude": "68 26'S",
+      "longitude": 391.0,
+      "lattitude": -6826.0,
+      "recent_observation": "12/15/26"
     },
     {
       "iceberg": "c21b",
@@ -128,7 +128,7 @@ window.icebergDataCallback({
       "dms_lattitude": "64 58'S",
       "longitude": 9553.0,
       "lattitude": -6458.0,
-      "recent_observation": "11/29/26"
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "c24",
@@ -136,7 +136,7 @@ window.icebergDataCallback({
       "dms_lattitude": "64 50'S",
       "longitude": 961.0,
       "lattitude": -6450.0,
-      "recent_observation": "11/29/26"
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "c30",
@@ -144,7 +144,7 @@ window.icebergDataCallback({
       "dms_lattitude": "64 46'S",
       "longitude": 9616.0,
       "lattitude": -6446.0,
-      "recent_observation": "11/29/26"
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "c31",
@@ -152,15 +152,15 @@ window.icebergDataCallback({
       "dms_lattitude": "64 43'S",
       "longitude": 9630.0,
       "lattitude": -6443.0,
-      "recent_observation": "11/29/26"
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "c33",
-      "dms_longitude": "101 16'E",
-      "dms_lattitude": "65 12'S",
-      "longitude": 10116.0,
-      "lattitude": -6512.0,
-      "recent_observation": "11/29/26"
+      "dms_longitude": "101 8'E",
+      "dms_lattitude": "65 14'S",
+      "longitude": 1018.0,
+      "lattitude": -6514.0,
+      "recent_observation": "12/15/26"
     },
     {
       "iceberg": "c35",
@@ -168,23 +168,23 @@ window.icebergDataCallback({
       "dms_lattitude": "66 13'S",
       "longitude": 14257.0,
       "lattitude": -6613.0,
-      "recent_observation": "11/29/26"
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "c36",
-      "dms_longitude": "146 34'E",
+      "dms_longitude": "146 35'E",
       "dms_lattitude": "67 27'S",
-      "longitude": 14634.0,
+      "longitude": 14635.0,
       "lattitude": -6727.0,
-      "recent_observation": "11/29/26"
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "c39",
-      "dms_longitude": "53 30'E",
-      "dms_lattitude": "65 22'S",
-      "longitude": 5330.0,
-      "lattitude": -6522.0,
-      "recent_observation": "11/29/26"
+      "dms_longitude": "51 12'E",
+      "dms_lattitude": "65 36'S",
+      "longitude": 5112.0,
+      "lattitude": -6536.0,
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "d15a",
@@ -192,7 +192,7 @@ window.icebergDataCallback({
       "dms_lattitude": "66 40'S",
       "longitude": 8147.0,
       "lattitude": -6640.0,
-      "recent_observation": "11/29/26"
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "d15b",
@@ -200,23 +200,15 @@ window.icebergDataCallback({
       "dms_lattitude": "67 1'S",
       "longitude": 8128.0,
       "lattitude": -671.0,
-      "recent_observation": "11/29/26"
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "d15c",
-      "dms_longitude": "79 32'E",
-      "dms_lattitude": "67 14'S",
-      "longitude": 7932.0,
-      "lattitude": -6714.0,
-      "recent_observation": "11/29/26"
-    },
-    {
-      "iceberg": "d15d",
-      "dms_longitude": "79 17'E",
-      "dms_lattitude": "67 19'S",
-      "longitude": 7917.0,
-      "lattitude": -6719.0,
-      "recent_observation": "11/29/26"
+      "dms_longitude": "79 25'E",
+      "dms_lattitude": "67 16'S",
+      "longitude": 7925.0,
+      "lattitude": -6716.0,
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "d23",
@@ -224,31 +216,31 @@ window.icebergDataCallback({
       "dms_lattitude": "69 28'S",
       "longitude": 7437.0,
       "lattitude": -6928.0,
-      "recent_observation": "11/29/26"
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "d30b",
-      "dms_longitude": "45 35'W",
-      "dms_lattitude": "60 37'S",
-      "longitude": -4535.0,
-      "lattitude": -6037.0,
-      "recent_observation": "11/29/26"
+      "dms_longitude": "45 31'W",
+      "dms_lattitude": "60 36'S",
+      "longitude": -4531.0,
+      "lattitude": -6036.0,
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "d32",
-      "dms_longitude": "39 19'W",
-      "dms_lattitude": "56 36'S",
-      "longitude": -3919.0,
-      "lattitude": -5636.0,
-      "recent_observation": "10/30/26"
+      "dms_longitude": "43 34'W",
+      "dms_lattitude": "54 52'S",
+      "longitude": -4334.0,
+      "lattitude": -5452.0,
+      "recent_observation": "12/02/26"
     },
     {
       "iceberg": "d33a",
-      "dms_longitude": "55 40'W",
-      "dms_lattitude": "64 30'S",
-      "longitude": -5540.0,
-      "lattitude": -6430.0,
-      "recent_observation": "11/18/26"
+      "dms_longitude": "55 4'W",
+      "dms_lattitude": "64 33'S",
+      "longitude": -554.0,
+      "lattitude": -6433.0,
+      "recent_observation": "12/05/26"
     },
     {
       "iceberg": "d33b",
@@ -272,7 +264,7 @@ window.icebergDataCallback({
       "dms_lattitude": "67 6'S",
       "longitude": 8155.0,
       "lattitude": -676.0,
-      "recent_observation": "11/29/26"
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "d35",
@@ -288,7 +280,7 @@ window.icebergDataCallback({
       "dms_lattitude": "66 16'S",
       "longitude": 8646.0,
       "lattitude": -6616.0,
-      "recent_observation": "11/29/26"
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "d37",
@@ -296,15 +288,15 @@ window.icebergDataCallback({
       "dms_lattitude": "69 12'S",
       "longitude": 3620.0,
       "lattitude": -6912.0,
-      "recent_observation": "11/29/26"
+      "recent_observation": "12/16/26"
     },
     {
       "iceberg": "uk324",
-      "dms_longitude": "148 48'E",
-      "dms_lattitude": "66 57'S",
-      "longitude": 14848.0,
-      "lattitude": -6657.0,
-      "recent_observation": "11/29/26"
+      "dms_longitude": "148 33'E",
+      "dms_lattitude": "67 6'S",
+      "longitude": 14833.0,
+      "lattitude": -676.0,
+      "recent_observation": "12/16/26"
     }
   ]
 });
