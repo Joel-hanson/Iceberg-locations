@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 11:14:36 UTC",
+  "generated_at": "2026-12-20 11:22:52 UTC",
   "total_observation_dates": 75,
   "total_records": 3362,
   "unique_icebergs": 111,
@@ -8,15 +8,15 @@
     "latest": "12/18/26"
   },
   "sample_icebergs": [
-    "a68j",
-    "a76f",
-    "b28",
-    "uk324",
-    "a68a",
-    "c18b",
-    "a85",
-    "c36",
-    "d36",
-    "c15"
+    "d29c",
+    "d15b",
+    "d30a",
+    "c39",
+    "b39",
+    "d21b",
+    "d33a",
+    "a80a",
+    "c38b",
+    "d36"
   ]
 }
